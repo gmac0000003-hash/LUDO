@@ -1,0 +1,10 @@
+{
+  "name": "Offline Ludo Master",
+  "description": "A high-performance, offline-capable Ludo game built as a PWA for seamless gameplay anywhere.",
+  "short_name": "LudoMaster",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ef4444",
+  "requestFramePermissions": []
+}
